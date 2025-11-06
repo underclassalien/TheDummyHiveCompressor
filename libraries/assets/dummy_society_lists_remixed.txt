@@ -1,0 +1,455 @@
+NAMES:
+Boram Lee
+Akira Jung
+Kai Jeon
+Naran Lau
+Miso Park
+Juno Tse
+Yuna Hwang
+Akira Singh
+Hera Oh
+Mari Kovacs
+Nia Hughes
+Kaito Carter
+Gitae Rossi
+Ariel Novak
+Adriana Georgiou
+Grace Bianchi
+Kai Ng
+Omar Farouk
+Naran Park
+Rohan Baek
+Nabi Johansson
+Atlas Jung
+Mina Kwon
+Hassan Ng
+Akira Kim
+Mina Diallo
+Tobin Baek
+Arin Tse
+Adriana Park
+Minseo Kim
+Naran Dubois
+Lena Baek
+Renley Jang
+Elliot Seo
+Jasper Choi
+Leila Hwang
+Keon Kang
+Gitae Hong
+Nadya Choi
+Theo Shin
+Arin Han
+Vesper Haddad
+Omar Schmidt
+Hassan Silva
+Harry Jang
+River Shin
+Gitae Kang
+Isaac Tse
+Dabin Jung
+Dusu Ivanov
+Riley Kim
+Jamie Adeyemi
+Sofia Ivanov
+Asha Garcia
+Cosmo Lau
+Dusu Hsu
+Riley Georgiou
+Yuri Silva
+Sol Kang
+Arin Ng
+Vesper Jeon
+Elliot Ivanov
+Sato Choi
+Haru Okafor
+Soraya Jung
+Taeyang Patel
+River Oh
+Yuna Lau
+Claire Jang
+Theo Park
+River Jeon
+Yuri Patel
+Nadya Singh
+Yara Rossi
+Gitae Oh
+Jason Kwon
+Gitae Jeon
+Dabin Haddad
+Kita Tse
+Rami Yamamoto
+Ezra Farouk
+Tobin Zhang
+Ezra Choi
+Gayoung Cooper
+Vesper Tanaka
+Cal Hong
+Mina Shin
+Kita Singh
+Tobin Haddad
+Soraya Wong
+Mari Haddad
+Dusu Hwang
+Zara Han
+Wooyoung Jang
+Fen Kwon
+Eli Alvarez
+Wooyoung Baek
+Lior Moon
+Kairos Park
+Hongmin Choi
+Aaliyah Garcia
+Hera Jang
+Mira Tse
+Jamie Oh
+Minseo Santos
+Ezra Lee
+Fen Jeon
+Zara Shin
+River Dubois
+Isaac Bennett
+Eli Hwang
+Mori Schmidt
+Dabin Song
+Makoto Garcia
+Sol Moon
+Cal Han
+Yohan Shin
+Solomon Lim
+Theo Murphy
+Seojin Jeon
+Arin Diallo
+Luca Tanaka
+Ezra Song
+Pixel Larsen
+Priyal Oh
+Julie Petrova
+Rohan Jung
+Nadya Farouk
+Ezra Chen
+Ariel Kwon
+Yuna Hong
+Ezra Kwon
+Renley Shin
+Naran Hughes
+Naran Petrova
+Priyal Han
+Sammy Jung
+Atlas Shin
+Yara Campbell
+Atlas Park
+Nova Choi
+Kai Song
+Yara Moon
+Ari Jang
+Mara Oh
+River Costa
+Asha Oh
+Jonah Lim
+Aiden Seo
+Evander Jung
+
+AGES:
+83
+29
+47
+28
+24
+33
+63
+19
+3
+29
+34
+34
+20
+52
+22
+25
+99
+29
+29
+39
+23
+30
+30
+36
+73
+20
+19
+36
+28
+33
+64
+29
+50
+43
+39
+38
+26
+57
+23
+46
+72
+84
+92
+32
+37
+43
+35
+21
+53
+61
+38
+40
+39
+35
+39
+96
+21
+46
+17
+27
+64
+20
+30
+35
+22
+62
+2
+24
+31
+58
+59
+29
+64
+26
+85
+30
+32
+4
+35
+30
+2
+20
+31
+26
+30
+82
+73
+39
+11
+24
+28
+30
+64
+36
+26
+6
+38
+92
+24
+30
+83
+31
+28
+67
+39
+31
+24
+29
+44
+40
+82
+76
+34
+23
+39
+21
+64
+57
+30
+27
+5
+71
+93
+23
+24
+48
+20
+30
+46
+21
+99
+23
+31
+97
+35
+25
+24
+96
+23
+38
+37
+54
+24
+36
+49
+30
+99
+12
+37
+39
+
+OCCUPATIONS:
+university student
+exchange student
+high school student
+language academy student
+gap year wanderer
+on leave from school
+part-time café worker
+convenience store clerk
+karaoke desk staff
+mall greeter
+perfume counter assistant
+airport staff
+security desk staff
+theme park crew
+arcade attendant
+bus terminal employee
+post office clerk
+warehouse picker
+laundry shop helper
+shoe repair apprentice
+flower shop assistant
+fish market worker
+boat cleaning crew
+bait factory line worker
+kimchi factory worker
+sprout farm staff
+golf course grounds crew
+pet grooming assistant
+vet clinic helper
+hospital admin clerk
+x-ray room assistant
+pharmacy stock assistant
+clinic sterilization staff
+research assistant
+lab support worker
+museum guide trainee
+library archive assistant
+print shop worker
+screen-printing staff
+freelance graphic worker
+accessory crafter
+idol trainee
+street performer
+wedding hall coordinator
+studio assistant
+film set runner
+audio booth assistant
+subtitling assistant
+esports media intern
+game tester
+IT support
+device repair tech
+3D print lab tech
+factory operator
+electronics assembly worker
+water plant attendant
+housing office clerk
+sanitation worker
+street cleaner
+cemetery grounds worker
+tax office clerk
+immigration office staff
+elderly care aide
+daycare assistant
+after-school tutor
+academy English instructor
+academy math instructor
+local politician aide
+café chain supervisor
+yogurt store owner
+stationery shop owner
+underground bar co-owner
+PC room manager
+karaoke room heir
+fish farm manager
+bait company owner
+dumpling factory founder
+crypto enthusiast
+resale vendor
+franchise investor
+real estate landlord
+family wealth caretaker
+creative freelancer
+desk job survivor
+drifter in between things
+temp admin worker
+call center agent
+bank clerk
+small business bookkeeper
+hair salon receptionist
+massage shop assistant
+delivery rider
+intern without end
+customer experience associate
+someone's nephew with a job
+living quietly, almost unnoticed
+full-time observer
+zookeeper
+airplane food loader
+train station mic announcer
+public bath cashier
+noraebang technician
+theme café mascot handler
+ice rink skate sharpener
+library puzzle room attendant
+VR arcade assistant
+gacha machine refill worker
+idol audition scheduler
+photo booth technician
+tour bus microphone host
+airport lost-luggage basement gremlin
+ferry snack counter worker
+city hall permit clerk
+community garden coordinator
+dumpling stall operator
+night market skewer vendor
+art supply mixer
+stage fog machine operator
+karaoke remote battery replacer
+aquarium algae scrubber
+pet turtle sitter
+museum statue dusting intern
+comic shop front desk
+toy store demo player
+arcade prize wall climber
+thrift shop sorter
+underground gallery intern
+street ramen cook
+public sculpture maintenance crew
+theme park parade walker
+idol lightstick tester
+calligraphy brush washer
+airport sleeping-chair inspector
+resort towel folder
+elevator music QA tester
+cat cafe litter scooper
+soft-serve trainee
+jazz bar sound assistant
+flower market bucket washer
+vitamin store promoter
+urban beekeeper
+subway escalator watcher
+amusement crane machine fixer
+indie brand community manager
+unregistered life coach
+unemployed but thinking deeply
+real estate landlord
+toy store demo player
+stage fog machine operator
+toy store demo player
